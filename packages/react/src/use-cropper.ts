@@ -388,14 +388,12 @@ const listen = (
       remember(mine.values, next, value, same);
     }
 
-    if (
-      !(
-        wrote &&
-        (aspect === undefined || sameAspect(next.aspect, aspect)) &&
-        (rotation === undefined || near(next.rotation, rotation)) &&
-        (zoom === undefined || near(level, zoom))
-      )
-    ) {
+    if (!(
+      wrote &&
+      (aspect === undefined || sameAspect(next.aspect, aspect)) &&
+      (rotation === undefined || near(next.rotation, rotation)) &&
+      (zoom === undefined || near(level, zoom))
+    )) {
       onValueChange?.(next, details);
     }
   });

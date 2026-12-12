@@ -63,7 +63,7 @@
     "@size-limit/preset-small-lib": "catalog:",
     "esbuild": "0.28.2",
     "publint": "catalog:",
-    "sharp": "0.35.5",
+    "sharp": "0.35.6",
     "size-limit": "catalog:",
     "tsdown": "catalog:",
     "typescript": "catalog:"
